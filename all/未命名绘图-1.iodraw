@@ -9,7 +9,7 @@
         </mxCell>
         <mxCell id="mEJ6JI7BSDgH9olmVKEg-7" value="" style="endArrow=none;html=1;rounded=0;entryX=0.682;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="mEJ6JI7BSDgH9olmVKEg-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="720" y="350" as="sourcePoint" />
+            <mxPoint x="730" y="350" as="sourcePoint" />
             <mxPoint x="770" y="310" as="targetPoint" />
             <Array as="points">
               <mxPoint x="740" y="340" />
