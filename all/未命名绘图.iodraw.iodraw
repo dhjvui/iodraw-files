@@ -134,9 +134,9 @@
           <mxGeometry x="630" y="110" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="4tXHH61Iyv2IXUsJysK_-46" value="寄养" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="210" y="38" width="90" height="60" as="geometry" />
+          <mxGeometry x="205" y="38" width="90" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="4tXHH61Iyv2IXUsJysK_-47" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="4tXHH61Iyv2IXUsJysK_-47" value="领养" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="400" y="35" width="90" height="60" as="geometry" />
         </mxCell>
       </root>
