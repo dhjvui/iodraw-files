@@ -121,7 +121,7 @@
         <mxCell id="4tXHH61Iyv2IXUsJysK_-39" value="共用同一批舍位" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="310" y="530" width="110" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="4tXHH61Iyv2IXUsJysK_-42" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="4tXHH61Iyv2IXUsJysK_-42" value="纸质登记本" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="210" y="180" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
