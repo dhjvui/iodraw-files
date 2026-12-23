@@ -1,0 +1,80 @@
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0" version="24.7.17">
+  <diagram id="5NNyYy5PyzsAqwKf6kvn" name="第 1 页">
+    <mxGraphModel dx="598" dy="654" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JosRyQytBwU6k8MmEUSd-1" value="" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="164" y="255" width="264" height="371" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-2" value="超期留置" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
+          <mxGeometry x="78" y="46" width="125" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-3" value="弃养认定" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
+          <mxGeometry x="78" y="169" width="124" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-4" value="分流:转领养或售出" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
+          <mxGeometry x="43" y="293" width="194" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-5" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="JosRyQytBwU6k8MmEUSd-1" source="JosRyQytBwU6k8MmEUSd-2" target="JosRyQytBwU6k8MmEUSd-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-6" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="JosRyQytBwU6k8MmEUSd-1" source="JosRyQytBwU6k8MmEUSd-3" target="JosRyQytBwU6k8MmEUSd-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-7" value="共享舍位资源池&#xa;付费寄养占用&#xa;待领养长期占用&#xa;隔离观察强制占用" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="200" y="120" width="165" height="86" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-8" value="区块1" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="100" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-9" value="区块2" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="170" y="20" width="100" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-10" value="区块3" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="321" y="20" width="100" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-11" value="区块4" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="471" y="20" width="101" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-12" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0;entryY=0.21;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-8" target="JosRyQytBwU6k8MmEUSd-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="70" y="94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.51;exitY=0.99;entryX=0.21;entryY=0;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-9" target="JosRyQytBwU6k8MmEUSd-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="221" y="94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-14" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.79;entryY=0;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-10" target="JosRyQytBwU6k8MmEUSd-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="371" y="94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-15" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=1;entryY=0.21;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-11" target="JosRyQytBwU6k8MmEUSd-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="522" y="94" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-7" target="JosRyQytBwU6k8MmEUSd-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
