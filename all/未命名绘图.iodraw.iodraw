@@ -148,8 +148,8 @@
         <mxCell id="4tXHH61Iyv2IXUsJysK_-49" value="数据互不相通" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="310" y="260" width="100" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="4tXHH61Iyv2IXUsJysK_-52" value="&lt;ul&gt;&lt;li&gt;Value 1&lt;/li&gt;&lt;li&gt;Value 2&lt;/li&gt;&lt;li&gt;Value 3&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" vertex="1" parent="1">
-          <mxGeometry x="100" y="560" width="520" height="80" as="geometry" />
+        <mxCell id="4tXHH61Iyv2IXUsJysK_-52" value="&lt;ul&gt;&lt;li&gt;舍位状态依赖人工记忆&lt;/li&gt;&lt;li&gt;费用逐项手算、无统一规则&lt;/li&gt;&lt;li&gt;领养成交后无回访跟踪&lt;/li&gt;&lt;/ul&gt;" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" vertex="1" parent="1">
+          <mxGeometry x="250" y="560" width="370" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
