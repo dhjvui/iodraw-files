@@ -34,8 +34,8 @@
             <mxPoint x="680" y="540" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-19" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="540" y="560" width="330" height="50" as="geometry" />
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-19" value="第 6 章测算的年可定量收益 3.1 万元" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="520" y="550" width="330" height="50" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
