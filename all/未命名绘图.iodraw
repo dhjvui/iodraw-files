@@ -4,27 +4,8 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="JosRyQytBwU6k8MmEUSd-1" value="" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;fillColor=#A6A6A6;" vertex="1" parent="1">
+        <mxCell id="JosRyQytBwU6k8MmEUSd-1" value="" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;fillColor=#A6A6A6;container=0;" vertex="1" parent="1">
           <mxGeometry x="183" y="310" width="264" height="371" as="geometry" />
-        </mxCell>
-        <mxCell id="JosRyQytBwU6k8MmEUSd-2" value="超期留置" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
-          <mxGeometry x="78" y="46" width="125" height="49" as="geometry" />
-        </mxCell>
-        <mxCell id="JosRyQytBwU6k8MmEUSd-3" value="弃养认定" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
-          <mxGeometry x="78" y="169" width="124" height="49" as="geometry" />
-        </mxCell>
-        <mxCell id="JosRyQytBwU6k8MmEUSd-4" value="分流:转领养或售出" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
-          <mxGeometry x="43" y="293" width="194" height="49" as="geometry" />
-        </mxCell>
-        <mxCell id="JosRyQytBwU6k8MmEUSd-5" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="JosRyQytBwU6k8MmEUSd-1" source="JosRyQytBwU6k8MmEUSd-2" target="JosRyQytBwU6k8MmEUSd-3">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="JosRyQytBwU6k8MmEUSd-6" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="JosRyQytBwU6k8MmEUSd-1" source="JosRyQytBwU6k8MmEUSd-3" target="JosRyQytBwU6k8MmEUSd-4">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="JosRyQytBwU6k8MmEUSd-7" value="共享舍位资源池&#xa;付费寄养占用&#xa;待领养长期占用&#xa;隔离观察强制占用" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="70" y="140" width="490" height="110" as="geometry" />
@@ -70,6 +51,25 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="JosRyQytBwU6k8MmEUSd-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-7" target="JosRyQytBwU6k8MmEUSd-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-2" value="超期留置" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="261" y="356" width="125" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-3" value="弃养认定" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="261" y="479" width="124" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-4" value="分流:转领养或售出" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="226" y="603" width="194" height="49" as="geometry" />
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-5" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=0.98;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-2" target="JosRyQytBwU6k8MmEUSd-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="JosRyQytBwU6k8MmEUSd-6" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="JosRyQytBwU6k8MmEUSd-3" target="JosRyQytBwU6k8MmEUSd-4">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
