@@ -26,7 +26,7 @@
           <mxGeometry x="770" y="210" width="150" height="90" as="geometry" />
         </mxCell>
         <mxCell id="mEJ6JI7BSDgH9olmVKEg-16" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="600" y="260" width="60" height="30" as="geometry" />
+          <mxGeometry x="450" y="450" width="530" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
