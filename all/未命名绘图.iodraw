@@ -5,7 +5,7 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="JosRyQytBwU6k8MmEUSd-1" value="" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;" vertex="1" parent="1">
-          <mxGeometry x="164" y="255" width="264" height="371" as="geometry" />
+          <mxGeometry x="183" y="310" width="264" height="371" as="geometry" />
         </mxCell>
         <mxCell id="JosRyQytBwU6k8MmEUSd-2" value="超期留置" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="JosRyQytBwU6k8MmEUSd-1">
           <mxGeometry x="78" y="46" width="125" height="49" as="geometry" />
@@ -27,7 +27,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="JosRyQytBwU6k8MmEUSd-7" value="共享舍位资源池&#xa;付费寄养占用&#xa;待领养长期占用&#xa;隔离观察强制占用" style="rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;" vertex="1" parent="1">
-          <mxGeometry x="200" y="120" width="165" height="86" as="geometry" />
+          <mxGeometry x="80" y="140" width="470" height="66" as="geometry" />
         </mxCell>
         <mxCell id="JosRyQytBwU6k8MmEUSd-8" value="区块1" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
           <mxGeometry x="20" y="20" width="100" height="49" as="geometry" />
