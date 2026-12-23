@@ -16,6 +16,9 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-9" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="660" y="320" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
