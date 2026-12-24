@@ -1,13 +1,13 @@
 <mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0" version="24.7.17">
   <diagram name="第 1 页" id="vVFAbU0Xo5rHDGAJwRhU">
-    <mxGraphModel dx="1213" dy="655" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="826" math="0" shadow="0">
+    <mxGraphModel dx="476" dy="654" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="826" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-1" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="300" y="143" width="650" height="270" as="geometry" />
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-7" value="" style="endArrow=none;html=1;rounded=0;entryX=0.682;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" target="mEJ6JI7BSDgH9olmVKEg-1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-7" value="" style="endArrow=none;html=1;rounded=0;entryX=0.682;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" target="mEJ6JI7BSDgH9olmVKEg-1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="730" y="140" as="sourcePoint" />
             <mxPoint x="770" y="310" as="targetPoint" />
@@ -16,25 +16,25 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-9" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;现有系统年运行开支 4.19 万元&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-9" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;现有系统年运行开支 4.19 万元&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="470" y="80" width="320" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-12" value="&amp;nbsp;可削减3.1万元&lt;div&gt;占74％&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;" vertex="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-12" value="&amp;nbsp;可削减3.1万元&lt;div&gt;占74％&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=24;" parent="1" vertex="1">
           <mxGeometry x="400" y="238" width="250" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-15" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;不可削减1.09万元占26％&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-15" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;不可削减1.09万元占26％&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="770" y="210" width="150" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-16" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;人力登记汇总 1.1 万 + 舍位空置 1.8 万 + 撞单赔偿 0.2 万&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-16" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;人力登记汇总 1.1 万 + 舍位空置 1.8 万 + 撞单赔偿 0.2 万&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="390" y="450" width="560" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-18" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-18" value="" style="endArrow=classic;html=1;rounded=0;" parent="1" edge="1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="680" y="500" as="sourcePoint" />
             <mxPoint x="680" y="540" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="mEJ6JI7BSDgH9olmVKEg-19" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;第 6 章测算的年可定量收益 3.1 万元&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="mEJ6JI7BSDgH9olmVKEg-19" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;第 6 章测算的年可定量收益 3.1 万元&lt;/font&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
           <mxGeometry x="510" y="550" width="330" height="50" as="geometry" />
         </mxCell>
       </root>
